@@ -1,0 +1,17 @@
+{
+  "name": "tech-vendas-pro",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.8.1",
+  "scripts": {
+    "dev": "corepack pnpm -r --parallel --filter ./apps/* run dev",
+    "build": "corepack pnpm -r --filter ./apps/* --filter ./packages/* run build",
+    "lint": "corepack pnpm -r --filter ./apps/* --filter ./packages/* run lint",
+    "typecheck": "corepack pnpm -r --filter ./apps/* --filter ./packages/* run typecheck",
+    "test": "corepack pnpm -r --filter ./apps/* --filter ./packages/* run test"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.3"
+  }
+}
