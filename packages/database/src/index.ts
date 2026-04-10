@@ -1,4 +1,4 @@
-
+import { integer, pgTable, varchar } from 'drizzle-orm/pg-core';
 
 export * from './schema/core';
 export * from './schema/pipeline';
